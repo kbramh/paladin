@@ -27,4 +27,9 @@ export default defineConfig([
     },
   },
   pluginPerfectionist.configs["recommended-alphabetical"],
+  {
+    rules: {
+      "perfectionist/sort-objects": "off",
+    },
+  },
 ]);
