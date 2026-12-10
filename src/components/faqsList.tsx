@@ -1,4 +1,4 @@
-import FaqItem from "./faqItem";
+import FaqItem from "./FaqItem";
 interface FaqDataProp {
   data: FaqsListProps[];
 }
