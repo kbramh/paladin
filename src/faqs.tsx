@@ -1,6 +1,6 @@
 import { createRoot } from "react-dom/client";
 
-import FaqsList from "./components/faqsList";
+import FaqsList from "./components/FaqsList";
 import Header from "./components/Header";
 
 const faqs = [
