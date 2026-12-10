@@ -116,34 +116,16 @@ textarea {
   background: linear-gradient(135deg, #e3f2fd, #bbdefb);
 }
 
-.faq-container {
-  box-sizing: border-box;
-  margin: 0;
-  padding-left: 12px;
+.faq-icon {
 }
 
-.faq-container h2,
-.faq-container h3 {
-  margin: 24px 0;
+.faq-item {
 }
 
-.faq-list {
-  display: flex;
-  gap: 60px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.faq-number {
 }
 
-.faq-list li {
-  display: flex;
-  flex: 1 1 280px;
-  flex-direction: column;
-}
-
-.faq-list li strong {
-  display: block;
-  min-height: 5.5em;
+.faq-title {
 }
 
 .form-side {
