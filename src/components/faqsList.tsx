@@ -10,7 +10,7 @@ interface FaqsListProps {
 
 export default function FaqsList({ data }: FaqDataProp) {
   return (
-    <div className="faqsection">
+    <div className="faq-section">
       {data.map((el: FaqsListProps, i: number) => (
         <FaqItem key={el.title} num={i} text={el.text} title={el.title} />
       ))}

@@ -112,10 +112,6 @@ textarea {
   position: absolute;
 }
 
-#faqs-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-}
-
 .form-side {
   background: var(--light);
   flex: 1;
