@@ -125,6 +125,13 @@ textarea {
 .faq-number {
 }
 
+.faq-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 24px auto;
+}
+
 .faq-title {
 }
 
