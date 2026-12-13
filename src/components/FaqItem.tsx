@@ -14,7 +14,7 @@ export default function FaqItem({ num, title, text }: FaqItemProps) {
   }
 
   return (
-    <div className="faq-item" onClick={handleToggle}>
+    <div className={`faq-item ${isOpen ? "open" : ""}`} onClick={handleToggle}>
       <p className="faq-number">{num < 9 ? `0${num + 1}` : num + 1}</p>
       <p className="faq-title">{title}</p>
       <p className="faq-icon">{isOpen ? "-" : "+"}</p>

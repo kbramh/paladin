@@ -3,6 +3,7 @@
 :root {
   --light: #f8f9fa;
   --primary: #0066cc;
+  --gray: #808080;
 }
 
 body {
@@ -101,7 +102,7 @@ textarea {
 .contact_page_logo {
   align-items: center;
   border-radius: 16px;
-  color: blue;
+  color: var(--primary);
   display: flex;
   flex-direction: column;
   font-size: 32px;
@@ -116,13 +117,46 @@ textarea {
   background: linear-gradient(135deg, #e3f2fd, #bbdefb);
 }
 
+.faq-content {
+  grid-column: 2 / -1;
+  line-height: 1.6;
+  padding-bottom: 16px;
+}
+
 .faq-icon {
+  font-size: 24px;
+  font-weight: 500;
 }
 
 .faq-item {
+  align-items: center;
+  border-top: 4px solid var(--gray);
+  border-bottom: 4px solid var(--gray);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+  column-gap: 24px;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  padding: 20px 48px 20px 24px;
+  row-gap: 32px;
+}
+
+.faq-item.open {
+  border-top: 4px solid purple;
+}
+
+.faq-item.open .faq-number {
+  color: purple;
+}
+
+.faq-item.open .faq-title {
+  color: purple;
 }
 
 .faq-number {
+  color: var(--gray);
+  font-size: 24px;
+  font-weight: 500;
 }
 
 .faq-section {
@@ -130,9 +164,12 @@ textarea {
   flex-direction: column;
   gap: 16px;
   margin: 24px auto;
+  max-width: 800px;
 }
 
 .faq-title {
+  font-size: 24px;
+  font-weight: 500;
 }
 
 .form-side {
@@ -157,7 +194,7 @@ li::marker {
 
 .logo {
   border-radius: 16px;
-  color: blue;
+  color: var(--primary);
   display: flex;
   flex-direction: column;
   font-size: 32px;
