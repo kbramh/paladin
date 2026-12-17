@@ -1,7 +1,7 @@
 export default function Breadcrumbs() {
   return (
     <div id="divBodyContent">
-      <div className="panel-heading">
+      <div className="breadcrumbs-panel-heading">
         <ol className="breadcrumb">
           <li>
             <a className="breadcrumb" href="#" title="Start">
