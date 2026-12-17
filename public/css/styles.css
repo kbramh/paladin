@@ -55,7 +55,7 @@ textarea {
   font-weight: 500;
 }
 
-.center-ribbon {
+.home-page-center-ribbon {
   display: grid;
   font-family: "Courier New", Courier, monospace;
   padding-top: 50px;
@@ -97,20 +97,6 @@ textarea {
 .contact-us-page-content {
   display: flex;
   flex-wrap: wrap;
-}
-
-.contact_page_logo {
-  align-items: center;
-  border-radius: 16px;
-  color: var(--primary);
-  display: flex;
-  flex-direction: column;
-  font-size: 32px;
-  left: 20px;
-  list-style: none;
-  margin: 0;
-  padding: 12px;
-  position: absolute;
 }
 
 #faqs-base-styling {
@@ -193,7 +179,7 @@ li::marker {
   font-size: 1.5em;
 }
 
-.logo {
+.paladin-logo {
   border-radius: 16px;
   color: var(--primary);
   display: flex;

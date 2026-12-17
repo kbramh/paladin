@@ -8,7 +8,7 @@ root.render(
   <>
     <Header />
     <div className="contact-us-page-container">
-      <div className="contact-uscontent">
+      <div className="contact-us-page-content">
         <div className="contact-us-page-form-side">
           <h1>Get in Touch</h1>
           <p>We&apos;re here to help &mdash; drop us a message!</p>

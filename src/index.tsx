@@ -7,7 +7,7 @@ root.render(
   <>
     <Header />
     <main>
-      <div className="center-ribbon">
+      <div className="home-page-center-ribbon">
         <h1>Notice a crime? Report it here!</h1>
         <div>
           <h2>Join thousands reporting crimes every day</h2>
