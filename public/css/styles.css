@@ -84,7 +84,7 @@ textarea {
   padding: 12px;
 }
 
-.contact-container {
+.contact-us-page-container {
   background: white;
   border-radius: 16px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
@@ -94,7 +94,7 @@ textarea {
   width: 100%;
 }
 
-.content {
+.contact-us-page-content {
   display: flex;
   flex-wrap: wrap;
 }
@@ -173,7 +173,7 @@ textarea {
   font-weight: 500;
 }
 
-.form-side {
+.contact-us-page-form-side {
   background: var(--light);
   flex: 1;
   min-width: 320px;
