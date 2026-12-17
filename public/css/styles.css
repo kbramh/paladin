@@ -4,6 +4,7 @@
   --light: #f8f9fa;
   --primary: #0066cc;
   --gray: #808080;
+  --purple: #800080;
 }
 
 body {
@@ -129,15 +130,15 @@ textarea {
 }
 
 .faq-item.open {
-  border-top: 4px solid purple;
+  border-top: 4px solid var(--purple);
 }
 
 .faq-item.open .faq-number {
-  color: purple;
+  color: var(--purple);
 }
 
 .faq-item.open .faq-title {
-  color: purple;
+  color: var(--purple);
 }
 
 .faq-number {
@@ -230,10 +231,10 @@ li::marker {
 }
 
 .report-fraud-main-button {
-  background-color: rgb(128, 0, 128);
-  border-color: rgb(128, 0, 128);
+  background-color: var(--purple);
+  border-color: var(--purple);
   border-radius: 4px;
-  color: rgb(255, 255, 255);
+  color: var(--light);
   font-size: 16 px;
   font-weight: bold;
 }
@@ -273,7 +274,7 @@ li::marker {
 .topnav a:hover {
   background-color: rgba(59, 130, 246, 0.1);
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-  color: purple;
+  color: var(--purple);
   transform: translateY(-2px);
 }
 
