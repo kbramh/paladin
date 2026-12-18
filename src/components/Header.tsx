@@ -2,7 +2,7 @@ export default function Header() {
   return (
     <header className="navbar">
       <a className="logoAnchorTag" href="/">
-        <div className="logo">Logo</div>
+        <div className="paladin-logo">Logo</div>
       </a>
       <nav className="nav-right">
         <div className="topnav">

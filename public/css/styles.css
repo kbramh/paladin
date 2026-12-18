@@ -1,9 +1,8 @@
-/* to apply root attributes, use notation var(--light); or var(--primary); as the value. */
-
 :root {
-  --light: #f8f9fa;
-  --primary: #0066cc;
+  --blue: #0066cc;
   --gray: #808080;
+  --light: #f8f9fa;
+  --purple: #800080;
 }
 
 body {
@@ -24,13 +23,13 @@ textarea {
   font-size: 1rem;
   line-height: 1;
   min-height: 44px;
-  min-width: 100px; /* helps avoid tiny buttons */
+  min-width: 100px;
   padding: 0.75em 0.5em;
 }
 
 .breadcrumb {
   align-items: center;
-  display: flex; /*makes it horizontal*/
+  display: flex;
   flex-wrap: wrap;
   gap: 12px;
   list-style: none;
@@ -55,25 +54,11 @@ textarea {
   font-weight: 500;
 }
 
-.center-ribbon {
+.home-page-center-ribbon {
   display: grid;
   font-family: "Courier New", Courier, monospace;
   padding-top: 50px;
   place-items: center;
-}
-
-/* #contact-us-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-  display: grid;
-  font-family: system-ui, sans-serif;
-  margin: 0;
-  min-height: 100vh;
-  padding: 20px;
-  place-items: center;
-} */
-
-#community-rules-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
 }
 
 .communityrules-h2-header {
@@ -84,8 +69,8 @@ textarea {
   padding: 12px;
 }
 
-.contact-container {
-  background: white;
+.contact-us-page-container {
+  background: var(--light);
   border-radius: 16px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
   max-width: 900px;
@@ -94,27 +79,16 @@ textarea {
   width: 100%;
 }
 
-.content {
+.contact-us-page-content {
   display: flex;
   flex-wrap: wrap;
 }
 
-.contact_page_logo {
-  align-items: center;
-  border-radius: 16px;
-  color: var(--primary);
-  display: flex;
-  flex-direction: column;
-  font-size: 32px;
-  left: 20px;
-  list-style: none;
-  margin: 0;
-  padding: 12px;
-  position: absolute;
-}
-
-#faqs-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+.contact-us-page-form-side {
+  background: var(--light);
+  flex: 1;
+  min-width: 320px;
+  padding: 60px;
 }
 
 .faq-content {
@@ -131,8 +105,8 @@ textarea {
 .faq-item {
   align-items: center;
   background-color: #e3f2fd;
-  border-top: 4px var(--gray);
-  border-bottom: 4px var(--gray);
+  border-top: 4px solid var(--gray);
+  border-bottom: 4px solid var(--gray);
   box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
   column-gap: 24px;
   cursor: pointer;
@@ -143,15 +117,15 @@ textarea {
 }
 
 .faq-item.open {
-  border-top: 4px solid purple;
+  border-top: 4px solid var(--purple);
 }
 
 .faq-item.open .faq-number {
-  color: purple;
+  color: var(--purple);
 }
 
 .faq-item.open .faq-title {
-  color: purple;
+  color: var(--purple);
 }
 
 .faq-number {
@@ -173,19 +147,8 @@ textarea {
   font-weight: 500;
 }
 
-.form-side {
-  background: var(--light);
-  flex: 1;
-  min-width: 320px;
-  padding: 60px;
-}
-
-#homepage-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-}
-
 input:focus {
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.5);
   outline: none;
 }
 
@@ -193,9 +156,13 @@ li::marker {
   font-size: 1.5em;
 }
 
-.logo {
+#paladin-base-styling {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+}
+
+.paladin-logo {
   border-radius: 16px;
-  color: var(--primary);
+  color: var(--blue);
   display: flex;
   flex-direction: column;
   font-size: 32px;
@@ -228,7 +195,7 @@ li::marker {
   margin-left: auto;
 }
 
-.panel-heading {
+.breadcrumbs-panel-heading {
   background-color: rgba(59, 130, 246, 0.1);
   border-top-left-radius: 3px;
   border-top-right-radius: 3px;
@@ -239,15 +206,11 @@ li::marker {
   width: fit-content;
 }
 
-#report-fraud-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-}
-
 .report-fraud-main-button {
-  background-color: rgb(128, 0, 128);
-  border-color: rgb(128, 0, 128);
+  background-color: var(--purple);
+  border-color: var(--purple);
   border-radius: 4px;
-  color: rgb(255, 255, 255);
+  color: var(--light);
   font-size: 16 px;
   font-weight: bold;
 }
@@ -277,7 +240,7 @@ li::marker {
 
 .topnav a {
   border-radius: 16px;
-  color: blue;
+  color: var(--blue);
   font-size: 24px;
   margin: 0 0 32px 0;
   padding: 16px;
@@ -287,7 +250,7 @@ li::marker {
 .topnav a:hover {
   background-color: rgba(59, 130, 246, 0.1);
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-  color: purple;
+  color: var(--purple);
   transform: translateY(-2px);
 }
 
@@ -308,6 +271,6 @@ li::marker {
 }
 
 .vendor_details_subclass_1 {
-  border: 1px solid grey;
+  border: 1px solid var(--gray);
   padding: 12px;
 }
