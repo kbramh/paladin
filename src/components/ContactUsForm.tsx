@@ -40,7 +40,7 @@ export default function ContactUsForm() {
   return (
     <form id="form">
       <TextField
-        className="textcontent"
+        className="contact-us-form-text-content"
         error={showValidation && !nameValid}
         label="Your name"
         onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
@@ -52,7 +52,7 @@ export default function ContactUsForm() {
         variant="outlined"
       />
       <TextField
-        className="textcontent"
+        className="contact-us-form-text-content"
         error={showValidation && !emailValid}
         label="Your email"
         onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
@@ -65,7 +65,7 @@ export default function ContactUsForm() {
         variant="outlined"
       />
       <TextField
-        className="textcontent"
+        className="contact-us-form-text-content"
         error={showValidation && !phoneValid}
         label="Your phone number"
         onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
@@ -77,7 +77,7 @@ export default function ContactUsForm() {
         variant="outlined"
       />
       <TextField
-        className="textcontent"
+        className="contact-us-form-text-content"
         error={showValidation && !infoValid}
         label="how can we help you?"
         onChange={(event: React.ChangeEvent<HTMLInputElement>) => {

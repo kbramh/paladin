@@ -196,7 +196,7 @@ li::marker {
   width: fit-content;
 }
 
-.report-fraud-main-button {
+.report-fraud-intro-page-button {
   background-color: var(--purple);
   border-color: var(--purple);
   border-radius: 4px;
@@ -205,7 +205,7 @@ li::marker {
   font-weight: bold;
 }
 
-.reporting-options {
+.report-fraud-intro-page-reporting-options {
   list-style-type: disc;
 }
 
@@ -217,7 +217,7 @@ li::marker {
   text-decoration: none;
 }
 
-.textcontent {
+.contact-us-form-text-content {
   margin: 12px 0;
   padding: 14px;
   width: 100%;
@@ -247,7 +247,7 @@ li::marker {
   padding: 0;
 }
 
-.vendor_details {
+.vendor_details_component {
   display: flex;
   margin-top: 1.5rem;
   gap: 16px;
@@ -255,7 +255,7 @@ li::marker {
   width: 100%;
 }
 
-.vendor_details_subclass_1 {
+.vendor_details_component_subclass_1 {
   border: 1px solid var(--gray);
   padding: 12px;
 }
