@@ -1,6 +1,6 @@
 export default function Intro() {
   return (
-    <main className="mainbody">
+    <main className="report-fraud-section-mainbody">
       <div id="divBodyContent">
         <form>
           <div className="panel-header">

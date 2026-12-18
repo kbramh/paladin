@@ -8,9 +8,9 @@ root.render(
     <Header />
     <main>
       <div>
-        <h2 className="communityrules-h2-header">Community Rules that we abide by on Paladin</h2>
+        <h2 className="community-rules-h2-header">Community Rules that we abide by on Paladin</h2>
         <div>
-          <h3 className="communityrules-h3-header">
+          <h3 className="community-rules-h3-header">
             Warning: failure to follow our community rules will result in a penality, the nature of which determines the
             severity of the consequence.
           </h3>

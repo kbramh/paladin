@@ -2,7 +2,7 @@ import Breadcrumbs from "./Breadcrumbs";
 
 export default function reportFraudVendorDetailsPage() {
   return (
-    <main className="mainbody">
+    <main className="report-fraud-section-mainbody">
       <Breadcrumbs />
       <div className="vendor_details">
         <span>Vendor Name</span>

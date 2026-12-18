@@ -40,7 +40,7 @@ export default function ReferrerInformation() {
   };
 
   return (
-    <main className="mainbody">
+    <main className="report-fraud-section-mainbody">
       <Breadcrumbs />
       <div>
         <form id="form">

@@ -2,7 +2,7 @@ import Breadcrumbs from "./Breadcrumbs";
 
 export default function Start() {
   return (
-    <main className="mainbody">
+    <main className="report-fraud-section-mainbody">
       <Breadcrumbs />
       <div>
         <h3>Disclaimer:</h3>

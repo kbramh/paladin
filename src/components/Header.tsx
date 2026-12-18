@@ -1,11 +1,11 @@
 export default function Header() {
   return (
-    <header className="navbar">
-      <a className="logoAnchorTag" href="/">
+    <header className="header-component-navbar">
+      <a className="paladin-logo-anchor-tag" href="/">
         <div className="paladin-logo">Logo</div>
       </a>
-      <nav className="nav-right">
-        <div className="topnav">
+      <nav className="header-component-nav-right">
+        <div className="header-component-top-nav">
           <ul>
             <li>
               <a href="/">Home</a>
@@ -24,7 +24,7 @@ export default function Header() {
             </li>
           </ul>
         </div>
-        <div className="right-icons">
+        <div className="header-component-right-icons">
           <a href="#">🔍</a>
         </div>
       </nav>
