@@ -17,16 +17,6 @@ textarea {
   resize: vertical;
 }
 
-.btn-styling {
-  background: linear-gradient(145deg, oklch(65% 0.15 240), oklch(55% 0.15 240));
-  border-radius: 0.5rem;
-  font-size: 1rem;
-  line-height: 1;
-  min-height: 44px;
-  min-width: 100px;
-  padding: 0.75em 0.5em;
-}
-
 .breadcrumb {
   align-items: center;
   display: flex;
@@ -225,11 +215,6 @@ li::marker {
 
 .right-icons a {
   text-decoration: none;
-}
-
-.submit1 {
-  border: 2px solid green;
-  box-shadow: none;
 }
 
 .textcontent {
