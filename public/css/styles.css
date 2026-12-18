@@ -17,16 +17,6 @@ textarea {
   resize: vertical;
 }
 
-.btn-styling {
-  background: linear-gradient(145deg, oklch(65% 0.15 240), oklch(55% 0.15 240));
-  border-radius: 0.5rem;
-  font-size: 1rem;
-  line-height: 1;
-  min-height: 44px;
-  min-width: 100px;
-  padding: 0.75em 0.5em;
-}
-
 .breadcrumb {
   align-items: center;
   display: flex;
@@ -61,11 +51,11 @@ textarea {
   place-items: center;
 }
 
-.communityrules-h2-header {
+.community-rules-h2-header {
   padding: 12px;
 }
 
-.communityrules-h3-header {
+.community-rules-h3-header {
   padding: 12px;
 }
 
@@ -171,24 +161,24 @@ li::marker {
   padding: 12px;
 }
 
-.logoAnchorTag {
+.paladin-logo-anchor-tag {
   text-decoration: none;
 }
 
-.mainbody {
+.report-fraud-section-mainbody {
   align-items: flex-start;
   display: flex;
   flex-direction: column;
   padding: 16px;
 }
 
-.navbar {
+.header-component-navbar {
   align-items: flex-start;
   display: flex;
   gap: 1.5rem;
 }
 
-.nav-right {
+.header-component-nav-right {
   align-items: center;
   display: flex;
   gap: 1rem;
@@ -206,7 +196,7 @@ li::marker {
   width: fit-content;
 }
 
-.report-fraud-main-button {
+.report-fraud-intro-page-button {
   background-color: var(--purple);
   border-color: var(--purple);
   border-radius: 4px;
@@ -215,30 +205,25 @@ li::marker {
   font-weight: bold;
 }
 
-.reporting-options {
+.report-fraud-intro-page-reporting-options {
   list-style-type: disc;
 }
 
-.right-icons {
+.header-component-right-icons {
   margin: 16px;
 }
 
-.right-icons a {
+.header-component-right-icons a {
   text-decoration: none;
 }
 
-.submit1 {
-  border: 2px solid green;
-  box-shadow: none;
-}
-
-.textcontent {
+.contact-us-form-text-content {
   margin: 12px 0;
   padding: 14px;
   width: 100%;
 }
 
-.topnav a {
+.header-component-top-nav a {
   border-radius: 16px;
   color: var(--blue);
   font-size: 24px;
@@ -247,14 +232,14 @@ li::marker {
   text-decoration: none;
 }
 
-.topnav a:hover {
+.header-component-top-nav a:hover {
   background-color: rgba(59, 130, 246, 0.1);
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   color: var(--purple);
   transform: translateY(-2px);
 }
 
-.topnav ul {
+.header-component-top-nav ul {
   display: flex;
   gap: 1.5rem;
   list-style: none;
@@ -262,7 +247,7 @@ li::marker {
   padding: 0;
 }
 
-.vendor_details {
+.vendor_details_component {
   display: flex;
   margin-top: 1.5rem;
   gap: 16px;
@@ -270,7 +255,7 @@ li::marker {
   width: 100%;
 }
 
-.vendor_details_subclass_1 {
+.vendor_details_component_subclass_1 {
   border: 1px solid var(--gray);
   padding: 12px;
 }

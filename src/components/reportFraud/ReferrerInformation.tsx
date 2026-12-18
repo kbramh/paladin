@@ -40,12 +40,12 @@ export default function ReferrerInformation() {
   };
 
   return (
-    <main className="mainbody">
+    <main className="report-fraud-section-mainbody">
       <Breadcrumbs />
       <div>
         <form id="form">
           <TextField
-            className="textcontent"
+            className="contact-us-form-text-content"
             error={showValidation && !nameValid}
             label="Your name"
             onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
@@ -57,7 +57,7 @@ export default function ReferrerInformation() {
             variant="outlined"
           />
           <TextField
-            className="textcontent"
+            className="contact-us-form-text-content"
             error={showValidation && !emailValid}
             label="Your email"
             onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
@@ -70,7 +70,7 @@ export default function ReferrerInformation() {
             variant="outlined"
           />
           <TextField
-            className="textcontent"
+            className="contact-us-form-text-content"
             error={showValidation && !phoneValid}
             label="Your phone number"
             onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
@@ -82,7 +82,7 @@ export default function ReferrerInformation() {
             variant="outlined"
           />
           <TextField
-            className="textcontent"
+            className="contact-us-form-text-content"
             error={showValidation && !infoValid}
             label="how can we help you?"
             onChange={(event: React.ChangeEvent<HTMLInputElement>) => {

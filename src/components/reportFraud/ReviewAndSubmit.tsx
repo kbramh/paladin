@@ -1,3 +1,3 @@
 export default function ReviewAndSubmit() {
-  return <main></main>;
+  return <main className="report-fraud-section-mainbody"></main>;
 }

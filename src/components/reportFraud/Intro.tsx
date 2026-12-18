@@ -1,6 +1,6 @@
 export default function Intro() {
   return (
-    <main className="mainbody">
+    <main className="report-fraud-section-mainbody">
       <div id="divBodyContent">
         <form>
           <div className="panel-header">
@@ -9,14 +9,14 @@ export default function Intro() {
             </span>
           </div>
           <br />
-          <div className="panel-body">
+          <div className="report-fraud-intro-page-panel-body">
             <p>
               If you know of a business or individual commiting fraud in Washington State, we would like to know about
               it. In addition to reporting on other crimes, Paladin is commited to identifying and reporting
               organizations and people that engage in fraud. If you have knowledge of a fradulant activity going on, you
               can report it using any of the following methods:
             </p>
-            <ul className="reporting-options">
+            <ul className="report-fraud-intro-page-reporting-options">
               <li>Complete and submit the following Online Referral Form</li>
               <li>
                 If the fraud you have discovered is abuse relating to Washington State public benefits programs, you
@@ -32,7 +32,7 @@ export default function Intro() {
               <br />
             </p>
             <a href="#start">
-              <button className="report-fraud-main-button" type="button">
+              <button className="report-fraud-intro-page-button" type="button">
                 Proceed
               </button>
             </a>
