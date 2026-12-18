@@ -63,20 +63,6 @@ textarea {
   place-items: center;
 }
 
-/* #contact-us-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-  display: grid;
-  font-family: system-ui, sans-serif;
-  margin: 0;
-  min-height: 100vh;
-  padding: 20px;
-  place-items: center;
-} */
-
-#community-rules-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-}
-
 .communityrules-h2-header {
   padding: 12px;
 }
@@ -100,8 +86,11 @@ textarea {
   flex-wrap: wrap;
 }
 
-#faqs-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+.contact-us-page-form-side {
+  background: var(--light);
+  flex: 1;
+  min-width: 320px;
+  padding: 60px;
 }
 
 .faq-content {
@@ -160,17 +149,6 @@ textarea {
   font-weight: 500;
 }
 
-.contact-us-page-form-side {
-  background: var(--light);
-  flex: 1;
-  min-width: 320px;
-  padding: 60px;
-}
-
-#homepage-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-}
-
 input:focus {
   box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.5);
   outline: none;
@@ -178,6 +156,10 @@ input:focus {
 
 li::marker {
   font-size: 1.5em;
+}
+
+#paladin-base-styling {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
 }
 
 .paladin-logo {
@@ -224,10 +206,6 @@ li::marker {
   border-bottom: 1px solid transparent;
   transform: translateY(-2px);
   width: fit-content;
-}
-
-#report-fraud-base-styling {
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
 }
 
 .report-fraud-main-button {
